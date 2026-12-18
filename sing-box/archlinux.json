@@ -2,16 +2,10 @@
   "version": 2,
   "rules": [
     {
-      "domain_suffix": [
-        ".archlinux.org",
-        ".archlinuxcn.org"
-      ]
+      "domain_suffix": ".archlinuxcn.org"
     },
     {
-      "domain": [
-        "archlinux.org",
-        "archlinuxcn.org"
-      ]
+      "domain": "archlinuxcn.org"
     }
   ]
 }
